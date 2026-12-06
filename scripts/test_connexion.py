@@ -3,7 +3,6 @@ import psycopg2
 from dotenv import load_dotenv
 
 load_dotenv()  # lit le fichier .env
-print("mdp lu :", os.getenv("DB_PASSWORD"))
 
 conn = psycopg2.connect(
     dbname=os.getenv("DB_NAME"),
