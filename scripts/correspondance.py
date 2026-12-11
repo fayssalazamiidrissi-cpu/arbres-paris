@@ -7,8 +7,8 @@ SYNONYMES = {
 }
 
 def charger_clean():
-    arbres =  pd.read_csv("data/clean/arbres_clean.csv",sep=";",encoding="utf-8")
-    arbo = pd.read_csv("data/clean/arboclimat_clean.csv", sep=";", encoding="utf-8")
+    arbres =  pd.read_csv("data/clean/arbres_clean.csv",sep=";",encoding="utf-8-sig")
+    arbo = pd.read_csv("data/clean/arboclimat_clean.csv", sep=";", encoding="utf-8-sig")
     return arbres, arbo
 
 def  lister_especes(arbres):
@@ -50,7 +50,7 @@ def correspondance_genre(especes, arbo):
 
 def sauvegarder(df, nom_fichier):
     os.makedirs("data/clean",exist_ok=True)
-    df.to_csv("data/clean/"+nom_fichier,sep=";", index=False, encoding="utf-8")
+    df.to_csv("data/clean/"+nom_fichier,sep=";", index=False, encoding="utf-8-sig")
 
 
 def main():

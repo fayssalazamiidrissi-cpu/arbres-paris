@@ -94,7 +94,7 @@ def separer_genre_espece(df):
 
 def sauvegarder(df, nom_fichier):
     os.makedirs("data/clean",exist_ok=True)
-    df.to_csv("data/clean/"+nom_fichier,sep=";", index=False, encoding="utf-8")
+    df.to_csv("data/clean/"+nom_fichier,sep=";", index=False, encoding="utf-8-sig")
 
 
 #print(df.shape)     # (nb de lignes, nb de colonnes)
