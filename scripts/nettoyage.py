@@ -76,10 +76,10 @@ def nettoyer_arboclimat(df):
                         ,"Hauteur ": "classe_hauteur"
                         ,"Stockage de carbone": "note_stockage"
                         ,"Résilience de l'essence": "resilience"
-                        ,"Impact sur les ICU": "icu"
-                        ,"Impact sur la biodiversité": "biodiversite"
-                        ,"Impact sur la qualité de l'air": "qualite_air"
-                        ,"Potentiel allergisant": "allergie"
+                        ,"Impact sur les ICU": "impact_chaleur"
+                        ,"Impact sur la biodiversité": "impact_biodiversite"
+                        ,"Impact sur la qualité de l'air": "impact_qualite_air"
+                        ,"Potentiel allergisant": "potentiel_allergisant"
                         ,"Valeur Moyenne": "valeur_moyenne"
                         ,"Nbre de valeurs": "nb_valeurs"})
     df["taxon"] = normaliser_nom(df["taxon"])
