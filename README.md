@@ -1,0 +1,156 @@
+# Arbres de Paris : CO₂ et robustesse climatique
+
+Mini-projet informatique M1 Géomatique (GéoData Paris).
+
+On croise l'inventaire des arbres de Paris avec le référentiel **Arboclimat** (ADEME) pour estimer le stockage de carbone et la robustesse climatique des arbres, par quartier, par arrondissement et par type d'espace. Les données sont nettoyées en Python, stockées dans une base **PostgreSQL**, analysées en SQL et cartographiées sous **QGIS**.
+
+## Structure du projet
+
+```
+arbres-paris/
+├── data/
+│   ├── raw/            données brutes (sur le Drive, pas sur Git)
+│   ├── clean/          données nettoyées, recréées par les scripts (pas sur Git)
+│   └── exports/        CSV de résultats pour QGIS (produits par analyse.py)
+├── docs/               sujet, diagramme de la base (modele_bdd.drawio / .png)
+├── scripts/
+│   ├── nettoyage.py        nettoie les données brutes → data/clean/
+│   ├── correspondance.py   relie les espèces de Paris à Arboclimat
+│   ├── import_bdd.py       crée les tables et remplit la base
+│   ├── analyse.py          calcule les indicateurs et produit les exports pour QGIS
+│   ├── utils.py            connexion à la base (SQLAlchemy), utilisée par analyse.py
+│   └── test_connexion.py   teste la connexion à PostgreSQL
+├── sql/
+│   ├── create_tables.sql   création des 6 tables
+│   └── requetes.sql        vue d'analyse, statistiques par zone, contrôles qualité
+├── .env.example        modèle du fichier de connexion
+└── requirements.txt    librairies Python
+```
+
+## Installation
+
+**1. Prérequis**
+- Python 3
+- PostgreSQL (avec pgAdmin si besoin), et une base vide appelée `arbres_paris`
+- Git
+
+**2. Récupérer le projet**
+```
+git clone https://github.com/fayssalazamiidrissi-cpu/arbres-paris.git
+cd arbres-paris
+```
+
+**3. Installer les librairies**
+
+Windows :
+```
+py -m pip install -r requirements.txt
+```
+Linux :
+```
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+`requirements.txt` contient : `pandas`, `psycopg2-binary`, `python-dotenv`, `sqlalchemy`.
+
+**4. Récupérer les données**
+
+Télécharger le contenu du dossier Drive `arbres-paris-data` (lien à demander au groupe) et le placer dans `data/raw/` :
+- `les-arbres.csv` : inventaire des arbres de Paris
+- `BDD choix des essences.csv` : référentiel Arboclimat
+- `arbre_zone.csv` : quartier et arrondissement de chaque arbre (jointure spatiale QGIS)
+- `quartiers_surface.csv`, `arrondissements_surface.csv` : surfaces en hectares (Lambert 93)
+
+**5. Créer le fichier `.env`**
+
+Copier `.env.example`, renommer la copie en `.env` et y mettre son mot de passe PostgreSQL. Ce fichier n'est jamais envoyé sur GitHub.
+
+```
+DB_NAME=arbres_paris
+DB_USER=postgres
+DB_PASSWORD=ton_mot_de_passe_ici
+DB_HOST=localhost
+DB_PORT=5432
+```
+
+Tous les scripts (`import_bdd.py`, `utils.py`…) lisent ces mêmes noms de variables.
+
+## Lancer les scripts
+
+À lancer depuis la racine du projet, **dans cet ordre** (sous Linux, remplacer `py` par `python3`) :
+
+```
+py scripts/nettoyage.py
+py scripts/correspondance.py
+py scripts/import_bdd.py
+py scripts/analyse.py
+```
+
+| Script | Lit | Produit |
+|---|---|---|
+| `nettoyage.py` | `data/raw/` | `data/clean/arbres_clean.csv`, `data/clean/arboclimat_clean.csv` |
+| `correspondance.py` | `data/clean/` | `data/clean/correspondance.csv` |
+| `import_bdd.py` | `data/clean/` + surfaces | la base `arbres_paris` remplie |
+| `analyse.py` | la base + `sql/requetes.sql` | la vue `v_arbre_analyse` et les CSV de `data/exports/` |
+
+`import_bdd.py` supprime et recrée les tables à chaque lancement : il peut être relancé sans risque de doublons.
+
+Résultat attendu dans la base :
+
+| Table | Lignes |
+|---|---|
+| arrondissement | 20 |
+| quartier | 80 |
+| type_espace | 10 |
+| essence_arboclimat | 68 |
+| espece | 1 001 |
+| arbre | 195 301 |
+
+## Résultats : les exports pour QGIS
+
+`analyse.py` crée dans la base la vue **`v_arbre_analyse`** (une ligne par arbre, avec son indice CO₂ et sa classe de robustesse), affiche des contrôles qualité, puis écrit dans `data/exports/` :
+
+| Fichier | Une ligne par | Jointure QGIS |
+|---|---|---|
+| `stats_quartier.csv` | quartier (80) | `id_zone` = `c_qu` |
+| `stats_arrondissement.csv` | arrondissement (20) | `id_zone` = `c_ar` |
+| `stats_domanialite.csv` | type d'espace (10) | pas de couche, tableau seul |
+| `co2_par_espece.csv` | espèce | pas de couche, tableau seul |
+
+Colonnes des fichiers de stats : `id_zone`, `nom_zone`, `nb_arbres`, `nb_reconnus`, `pct_reconnus`, `nb_arbres_co2`, `co2_total`, `co2_moyen`, `surface_ha`, `co2_ha`, `pct_adaptees`, `pct_incertaines`, `pct_non_renseignees`, `classe_co2`, `classe_robustesse`.
+
+- `classe_co2` est calculée sur `co2_ha` (quartiers, arrondissements) ou sur `co2_moyen` (types d'espace, qui n'ont pas de surface)
+- `classe_robustesse` est calculée sur `pct_adaptees`
+- les classes vont de 1 (faible) à 5 (fort), découpées par **quantiles** (option Jenks possible dans `analyse.py`, avec `pip install mapclassify`)
+- séparateur virgule, point décimal, UTF-8
+
+## Modèle de la base
+
+Diagramme complet : `docs/modele_bdd.png`.
+
+```
+arrondissement 1 ── * quartier 1 ── * arbre * ── 1 espece * ── 0..1 essence_arboclimat
+                                          * ── 1 type_espace
+```
+
+**À savoir pour les requêtes :**
+- les notes à utiliser pour les calculs (`note_stockage`, `resilience`) sont dans la table **espece** : c'est la note retenue après correspondance, y compris la moyenne du genre
+- l'arrondissement d'un arbre se retrouve en passant par le quartier : `arbre.c_qu → quartier.c_ar`
+- les arbres à circonférence nulle s'excluent avec `circonference > 0`
+- `c_qu` (1 à 80) et `c_ar` (1 à 20) sont les mêmes codes que dans les couches QGIS
+
+## Choix de traitement
+
+- **Périmètre** : arbres situés dans Paris, bois de Boulogne et de Vincennes compris. Les arbres gérés par la Ville hors de Paris (92, 93, 94) sont exclus.
+- **Correspondance des espèces** avec Arboclimat, dans cet ordre : synonyme botanique (ex. *Platanus × hispanica* = *Platanus × acerifolia*), nom exact, puis moyenne du genre. 87,9 % des arbres ont une note.
+- **Indice CO₂** = note de stockage × circonférence². C'est un indice relatif, pas des tonnes.
+- **Robustesse** : adaptée (résilience ≥ 3,5), incertaine (= 2,5), non renseignée (vide).
+- **Données manquantes** : 1 arbre sans genre (classé "inconnu") et 1 arbre sans type d'espace (classé "Non renseigné").
+
+## Équipe
+
+- BDD : nettoyage, correspondance des espèces, base PostgreSQL
+- Analyses : calcul des indicateurs, exports pour QGIS
+- SIG : jointure spatiale, surfaces, cartes
