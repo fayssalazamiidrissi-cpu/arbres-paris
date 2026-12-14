@@ -19,8 +19,11 @@ from sqlalchemy import text
 
 from utils import get_engine
 
-FICHIER_REQUETES = "requetes.sql"
-DOSSIER_EXPORT = os.path.join("data", "exports")
+
+# dossier du projet = le dossier au-dessus de scripts/
+DOSSIER_PROJET = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+FICHIER_REQUETES = os.path.join(DOSSIER_PROJET, "sql", "requetes.sql")
+DOSSIER_EXPORT = os.path.join(DOSSIER_PROJET, "data", "exports")
 NB_CLASSES = 5
 METHODE_CLASSES = "quantiles"  # "quantiles" ou "jenks" (jenks demande : pip install mapclassify)
 

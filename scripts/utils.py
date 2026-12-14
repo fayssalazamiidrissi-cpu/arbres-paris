@@ -6,7 +6,7 @@ Les identifiants sont lus dans un fichier .env (jamais dans le code, jamais sur 
     PGPORT=5432
     PGDATABASE=arbres_paris
     PGUSER=postgres
-    PGPASSWORD=mon_mot_de_passe
+    PGPASSWORD=postgres
 """
 import os
 
