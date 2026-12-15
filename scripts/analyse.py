@@ -129,15 +129,6 @@ def exporter_csv(df, nom_fichier):
 
 # ------------------------------------------------------------- étapes du script
 
-def controle_qualite(engine, requetes):
-    """Affiche les contrôles à regarder avant de faire confiance aux résultats."""
-    print("\n=== Contrôle qualité ===")
-    print("\nType de correspondance (nombre d'arbres) :")
-    print(lire(engine, requetes["controle_correspondance"]).to_string(index=False))
-    print("\nCirconférences :")
-    print(lire(engine, requetes["controle_circonference"]).to_string(index=False))
-    print("\nEspèces non trouvées (top 20) :")
-    print(lire(engine, requetes["especes_non_trouvees"]).to_string(index=False))
 
 
 def exporter_niveau(engine, requetes, nom_requete, avec_surface, fichier):
@@ -153,7 +144,6 @@ def main():
     requetes = charger_requetes(FICHIER_REQUETES)
 
     executer(engine, requetes["vue"])
-    controle_qualite(engine, requetes)
 
     print("\n=== Exports ===")
     exporter_niveau(engine, requetes, "stats_quartier", True, "stats_quartier.csv")

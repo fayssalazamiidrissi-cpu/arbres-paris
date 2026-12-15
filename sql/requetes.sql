@@ -1,6 +1,3 @@
--- requetes.sql : requetes de la partie Analyses
--- Chaque bloc commence par une ligne "-- name: nom" que analyses.py utilise pour le retrouver.
--- Les pourcentages, moyennes et classes sont calcules ensuite dans pandas.
 
 
 -- name: vue
@@ -102,29 +99,4 @@ GROUP BY genre, nom_espece
 ORDER BY co2_total DESC NULLS LAST;
 
 
--- name: controle_correspondance
-SELECT e.type_correspondance, COUNT(*) AS nb_arbres
-FROM arbre a
-JOIN espece e ON e.id_espece = a.id_espece
-GROUP BY e.type_correspondance
-ORDER BY nb_arbres DESC;
 
-
--- name: controle_circonference
-SELECT
-    COUNT(*) AS nb_arbres,
-    COUNT(*) FILTER (WHERE circonference = 0) AS nb_circ_zero,
-    COUNT(*) FILTER (WHERE circonference IS NULL) AS nb_circ_vide,
-    MAX(circonference) AS circ_max,
-    PERCENTILE_CONT(0.99) WITHIN GROUP (ORDER BY circonference) AS circ_p99
-FROM arbre;
-
-
--- name: especes_non_trouvees
-SELECT e.genre, e.nom_espece, COUNT(*) AS nb_arbres
-FROM arbre a
-JOIN espece e ON e.id_espece = a.id_espece
-WHERE e.type_correspondance = 'aucune'
-GROUP BY e.genre, e.nom_espece
-ORDER BY nb_arbres DESC
-LIMIT 20;
