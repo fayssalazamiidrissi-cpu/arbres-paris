@@ -1,0 +1,1002 @@
+genre,nom_espece,nb_arbres,nb_arbres_co2,co2_total
+platanus,x hispanica,36629,36587,3362792165.0
+aesculus,hippocastanum,17444,17354,664988464.0
+styphnolobium,japonicum,10013,9973,219734528.0
+tilia,tomentosa,7314,7218,173247980.0
+acer,pseudoplatanus,4466,4321,140840118.0
+platanus,occidentalis,1731,1730,93421566.0
+acer,platanoides,5224,5143,92808534.0
+platanus,orientalis,1023,1021,64845002.0
+tilia,platyphyllos,2529,2512,57567796.0
+aesculus,x carnea,4037,4022,53563110.0
+fraxinus,excelsior,2325,2274,43150562.0
+tilia,sp.,1944,1865,39698291.54835439
+fagus,sylvatica,1688,1028,36732324.0
+tilia,cordata,3871,3789,35007190.0
+corylus,colurna,2773,2756,32804918.0
+quercus,robur,1490,1184,30515758.0
+tilia,x euchlora,2010,1998,30466392.392916203
+taxus,baccata,2548,2466,28538298.0
+tilia,x europaea,2095,2026,28210630.0
+carpinus,betulus,3122,3008,26102764.0
+pinus,nigra,2214,1805,24673072.0
+populus,nigra,791,768,24205155.0
+aesculus,sp.,624,621,23862794.0
+acer,campestre,2886,2667,21347307.0
+cedrus,atlantica,628,605,19324555.0
+pyrus,calleryana,3263,3196,19155448.0
+quercus,sp.,698,682,16723095.75
+ulmus,,1391,1350,16341049.66809082
+prunus,,1336,1322,15960198.0
+gleditsia,triacanthos,1450,1385,15394029.0
+paulownia,tomentosa,1259,1251,15284420.0
+gleditsia,triacanthos f. inermis,733,714,15076470.0
+populus,x canadensis,625,624,14793863.0
+acer,saccharinum,395,389,13547183.538585663
+catalpa,bignonioides,494,485,13335050.0
+liriodendron,tulipifera,627,623,12010288.0
+pinus,nigra subsp. nigra,1102,1079,11577418.0
+prunus,serrulata,1129,1093,11470886.0
+acer,negundo,625,609,11286951.282235384
+prunus,avium,1559,1496,10828442.0
+platanus,sp.,199,199,10266886.0
+ulmus,sp.,448,432,9400387.114912033
+betula,pendula,1072,1034,9324058.0
+populus,alba,438,428,9173668.0
+quercus,petraea,471,436,8938032.0
+fraxinus,ornus,1049,996,8923662.0
+ginkgo,biloba,1129,1075,8750848.0
+quercus,rubra,537,514,8443993.5
+prunus,cerasifera,750,731,8377058.0
+koelreuteria,paniculata,862,826,8084284.0
+quercus,cerris,687,663,7695444.0
+quercus,pubescens,349,330,7672378.5
+acer,sp.,420,376,7215042.087590456
+salix,alba,174,170,6627678.0
+acer,cappadocicum,358,345,6216391.78827095
+ulmus,minor,263,244,6137206.0
+prunus,sp.,569,529,5332728.0
+cedrus,deodara,212,192,5022746.0
+pinus,nigra subsp. laricio,318,289,4890939.0
+parrotia,persica,705,674,4889919.0
+quercus,ilex,1125,1027,4778964.0
+pinus,sylvestris,870,781,4697796.0
+prunus,x subhirtella,517,508,4395224.0
+fraxinus,sp.,334,333,4333986.0
+magnolia,grandiflora,885,833,4315600.0
+alnus,cordata,214,213,4201126.0
+acer,monspessulanum,775,714,4181134.8575913906
+tilia,americana,201,194,4163818.0
+populus,sp.,143,142,4024304.0
+fraxinus,angustifolia,726,710,4020132.0
+zelkova,carpinifolia,208,206,3521068.0
+prunus,padus,703,646,3487760.0
+fraxinus,americana,313,301,3245094.0
+zelkova,serrata,556,537,3204158.0
+betula,utilis,327,321,2813104.0
+liquidambar,styraciflua,720,699,2765141.0
+aesculus,pavia,50,50,2031038.0
+thuja,sp.,155,155,1908825.0
+fraxinus,,102,102,1810618.0
+malus,tschonoskii,323,321,1759496.0
+quercus,frainetto,85,84,1714387.5
+populus,simonii,66,62,1665085.0
+malus,sp.,340,330,1654586.0
+pinus,wallichiana,106,103,1647288.0
+pinus,pinea,106,101,1634407.0
+acer,rubrum,159,158,1508471.9486217499
+acer,palmatum,188,166,1485133.9494166374
+betula,sp.,174,161,1482660.0
+tilia,x flavescens,193,193,1343789.964401722
+acer,x freemanii,397,377,1308010.6221160889
+quercus,palustris,78,77,1211280.75
+malus,domestica,1173,1164,1158138.0
+populus,x canescens,102,102,1154047.0
+salix,babylonica,65,58,1103335.5
+prunus,serrula,185,177,1064672.0
+crataegus,laevigata,180,165,1056624.0
+populus,n. sp.,26,26,1039825.0
+cedrus,sp.,70,69,1039790.0
+alnus,glutinosa,133,119,1019264.0
+malus,,323,299,985124.0
+tilia,mongolica,130,128,978733.7740724087
+aesculus,flava,24,21,935884.0
+thuja,plicata,131,114,923376.0
+malus,floribunda,129,126,920662.0
+betula,papyrifera,63,60,892174.0
+prunus,laurocerasus,63,60,889400.0
+malus,trilobata,239,237,863770.0
+acer,opalus,127,120,806264.6392054558
+cedrus,libani,42,37,806040.0
+prunus,mahaleb,181,160,792246.0
+prunus,x schmittii,199,199,785050.0
+prunus,domestica,165,164,763414.0
+ulmus,glabra huds.,50,50,738964.479681015
+magnolia,x soulangeana,205,187,738421.0
+prunus,x yedoensis,132,123,730188.0
+corylus,avellana,132,110,681778.0
+ulmus,pumila,16,13,665464.4761762619
+malus,pumila,77,75,661948.0
+acer,buergerianum,141,137,634517.3117218018
+pinus,sp.,120,111,632632.0
+salix,sp.,41,36,632547.0
+quercus,suber,54,49,624845.25
+alnus,x spaethii,167,167,623866.0
+magnolia,kobus,300,299,614891.0
+prunus,lusitanica,101,100,611888.0
+castanea,sativa,127,124,601060.0
+alnus,sp.,32,30,598900.0
+populus,tremula,84,83,597884.0
+ulmus,glabra,20,18,587280.0
+acer,tataricum subsp. ginnala,156,149,570292.3139092922
+quercus,coccifera,27,27,556503.75
+salix,babylonica var. pekinensis,12,7,552973.5
+betula,nigra,52,44,548736.0
+pyrus,salicifolia,126,124,533270.0
+pyrus,communis,803,797,531230.0
+tilia,dasystyla,36,30,528109.1860098839
+ulmus,x hollandica,56,51,505042.246304512
+prunus,cerasus,41,41,496664.0
+quercus,coccinea,62,61,488853.0
+prunus,x hillieri,79,79,487808.0
+crataegus,monogyna,149,136,483096.0
+prunus,maackii,127,124,480888.0
+prunus,sargentii,93,86,478804.0
+pyrus,sp.,93,91,471134.0
+tilia,henryana,91,88,457226.9878876209
+crataegus,sp.,87,85,456279.0
+quercus,castaneifolia,37,35,455478.75
+acer,davidii,63,60,451527.984621048
+zelkova,sp.,32,32,423322.0
+quercus,imbricaria,76,66,412146.0
+pinus,mugo,45,31,412143.0
+pinus,strobus,40,34,402296.0
+acer,,93,90,388978.32008481026
+castanea,sp.,76,76,387312.0
+fraxinus,pennsylvanica,69,65,367008.0
+populus,deltoides,50,48,364995.0
+sorbus,aucuparia,183,173,356318.0
+prunus,fleur n. sp.,38,38,298758.0
+acer,japonicum,22,21,293614.9899995327
+betula,pubescens,75,73,292752.0
+quercus,x turneri,19,18,289550.25
+zelkova,sinica,4,3,279450.0
+prunus,dulcis,105,101,271594.0
+aesculus,,20,20,270880.0
+corylus,sp.,12,9,264350.0
+quercus,macrocarpa,6,6,254418.75
+quercus,,18,17,249369.75
+magnolia,sp.,56,40,245093.0
+acer,griseum,65,61,240846.6584634781
+salix,caprea,58,51,236364.0
+cedrus,,7,7,230850.0
+alnus,incana,33,33,224542.0
+malus,sylvestris,117,91,211702.0
+betula,ermanii,8,8,209246.0
+populus,,24,24,206643.0
+pyrus,nivalis,20,20,202234.0
+pinus,,31,31,195934.0
+platanus,,13,13,192251.5
+sorbus,intermedia,77,73,187998.0
+alnus,,17,16,185168.0
+acer,x zoeschense,26,26,182746.6604423523
+quercus,x hispanica,42,40,179226.0
+pinus,pinaster,28,25,178248.0
+prunus,armeniaca,102,102,172404.0
+acer,heldreichii,2,2,162371.99446964264
+prunus,persica,79,78,161774.0
+taxus,,17,17,156941.0
+tilia,,20,20,144388.79617500305
+sorbus,torminalis,74,69,143968.0
+quercus,phellos,37,27,143885.25
+salix,cinerea,8,6,140100.0
+pyrus,pyrifolia,14,14,137350.0
+carpinus,sp.,9,6,134172.0
+gleditsia,sp.,13,13,132633.0
+quercus,suber subsp. occidentalis,1,1,121104.0
+catalpa,sp.,4,4,117150.0
+sorbus,sp.,51,47,116390.0
+crataegus,x media,27,26,116037.0
+populus,lasiocarpa,5,5,110134.0
+malus,toringo,34,34,107788.0
+salix,viminalis,37,19,106450.0
+tilia,dasystyla subsp. caucasica,8,6,100844.99732851982
+quercus,serrata,3,3,95512.5
+prunus,spinosa,10,10,93878.0
+quercus,macranthera,10,7,92436.75
+betula,,11,11,92432.0
+catalpa,xerubescens,5,5,90838.0
+populus,trichocarpa,2,2,90400.0
+quercus,robur (fastigiata group),13,13,89437.5
+malus,toringoides,61,61,89422.0
+crataegus,,27,27,87309.0
+catalpa,speciosa,3,3,85018.0
+quercus,acutissima,26,23,84550.5
+pyrus,,30,29,84134.0
+sorbus,latifolia,39,39,83112.0
+thuja,occidentalis,54,52,81510.0
+thuja,,4,4,81369.0
+sorbus,x thuringiaca,5,5,78268.0
+taxus,sp.,6,6,77050.0
+salix,x pendulina,6,4,69871.5
+acer,x coriaceum,1,1,68228.99767613411
+acer,saccharum,9,7,66912.9977209568
+sorbus,domestica,21,15,66794.0
+prunus,nigra,4,4,66600.0
+malus,x zumi,16,16,66450.0
+ulmus,campestre,2,2,66197.7809343338
+acer,capillipes,17,15,65916.66442155838
+betula,lenta,3,2,65810.0
+prunus,fruit n. sp.,11,10,65550.0
+malus,ioensis,3,3,63700.0
+fagus,sp.,4,4,62562.0
+acer,rufinerve,26,21,61541.66457056999
+crataegus,x lavalleei,20,18,59292.0
+paulownia,sp.,8,8,59141.0
+corylus,maxima,8,6,58500.0
+pinus,radiata,3,2,53489.0
+crataegus,persimilis,40,39,52452.0
+paulownia,,8,8,52269.0
+fagus,japonica,1,1,51200.0
+pinus,nigra subsp. salzmannii,32,31,50730.0
+quercus,variabilis,6,6,50512.5
+salix,,5,5,50137.5
+malus,baccata,13,9,48650.0
+carpinus,orientalis,7,4,47290.0
+quercus,bicolor,26,13,46883.25
+prunus,x blireana,8,8,46740.0
+quercus,faginea,4,3,46392.75
+pinus,bungeana,14,12,44605.0
+magnolia,stellata,36,33,41727.0
+catalpa,bungei,4,2,40450.0
+ulmus,parvifolia,14,13,40366.66859149933
+acer,carpinifolium,7,5,40242.99862933159
+populus,x berolinensis,10,8,39882.0
+gleditsia,,11,11,39474.0
+quercus,nigra,3,2,38756.25
+quercus,pontica,1,1,36290.25
+malus,x purpurea,6,6,35148.0
+quercus,marilandica,2,2,34312.5
+malus,fruit n. sp.,16,16,34000.0
+quercus,pyrenaica,7,6,33250.5
+salix,aurita,5,3,32850.0
+parrotia,,9,9,32775.0
+prunus,incisa,3,3,32058.0
+ulmus,n. sp.,1,1,32000.001525878906
+malus,spectabilis,4,4,30318.0
+catalpa,,3,3,30000.0
+catalpa,ovata,5,2,29780.0
+quercus,canariensis,1,1,29756.25
+taxus,baccata f. aurea,5,5,29725.0
+prunus,mandshurica,1,1,29282.0
+ulmus,laevis,29,29,29166.66805744171
+carpinus,caroliniana,3,3,28168.0
+malus,fleur n. sp.,7,7,27750.0
+fraxinus,quadrangulata,5,2,26944.0
+ulmus,minor var. vulgaris,4,4,26588.89015674591
+gleditsia,sinensis,9,7,25725.0
+tilia,oliveri,2,2,24524.999350309372
+betula,albosinensis,6,6,24250.0
+quercus,dentata,7,7,23483.25
+acer,negundo var. californicum,8,8,23391.665869951248
+betula,populifolia,9,8,23346.0
+sorbus,aria,6,6,22900.0
+quercus,shumardii,13,13,22106.25
+carpinus,,15,14,22012.0
+magnolia,denudata,4,3,21490.0
+magnolia,x loebneri,48,47,21464.0
+pyrus,fleur n. sp.,4,4,20950.0
+acer,x durettii,1,1,20617.332631111145
+magnolia,,26,26,20260.0
+betula,maximowicziana,3,2,20250.0
+platanus,acerifolia,2,2,19841.5
+platanus,n. sp.,1,1,19687.5
+pinus,jeffreyi,1,1,19600.0
+crataegus,monogyna var. monogyna,2,2,19347.0
+liquidambar,sp.,5,5,19248.0
+quercus,x libanerris,1,1,18225.0
+prunus,n. sp.,12,12,16800.0
+quercus,glauca,7,5,16749.0
+koelreuteria,sp.,5,5,15700.0
+betula,pendula var. pendula,5,5,15612.0
+aesculus,x neglecta,3,1,15488.0
+zelkova,,15,15,15388.0
+prunus,japonica,5,5,14956.0
+malus,x atrosanguinea,2,2,14800.0
+salix,fragilis,8,6,14632.5
+aesculus,parviflora,7,6,14348.0
+acer,tataricum,12,12,14184.33285021782
+acer,cissifolium,9,7,14067.666187524796
+ulmus,parviflora,2,2,13555.556201934814
+salix,rosmarinifolia,10,10,12862.5
+quercus,berberidifolia,1,1,12656.25
+prunus,glandulosa,2,2,12250.0
+carpinus,turczaninowii,4,3,11746.0
+prunus,pendula,2,2,11650.0
+prunus,serotina,4,4,11500.0
+betula,utilis subsp. albosinensis,5,5,11448.0
+tilia,americana var. heterophylla,3,2,11419.199697494507
+liquidambar,,7,7,11342.0
+pyrus,fruit n. sp.,17,17,10950.0
+malus,toringo var. sargentii,10,8,10550.0
+acer,obtusifolium,3,3,10499.999642372131
+koelreuteria,,5,5,10378.0
+acer,circinatum,1,1,9858.332997560501
+acer,triflorum,4,3,9683.333003520966
+acer,davidii subsp. grosseri,5,4,9634.333005189896
+quercus,petraea subsp. dschorochensis,1,1,9506.25
+acer,n. sp.,2,2,9333.333015441895
+prunus,itosakura,2,2,9250.0
+prunus,lusitanica subsp.azorica,1,1,9248.0
+pinus,halepensis,5,4,9100.0
+prunus,x gondouinii,1,1,8978.0
+crataegus,japonicum,1,1,8748.0
+quercus,rysophylla,2,2,8732.25
+crataegus,x mordenensis,7,7,8400.0
+quercus,x kewensis,5,4,8100.0
+cedrus,libani subsp. brevifolia,4,1,8100.0
+acer,pensylvanicum,9,9,7816.666400432587
+acer,truncatum,4,4,7233.333086967468
+taxus,x media,3,1,7225.0
+prunus,rufa,1,1,7200.0
+betula,n. sp.,1,1,7200.0
+betula,medwediewii,2,1,7200.0
+malus,hupehensis,2,2,7082.0
+magnolia,liliiflora,3,2,6925.0
+carpinus,japonica,10,9,6668.0
+castanea,,3,3,6650.0
+quercus,ilicifolia,5,4,6543.0
+populus,balsamifera,1,1,6400.0
+prunus,davidiana,4,2,6068.0
+fagus,purpurea,1,1,6050.0
+sorbus,x arnoldiana,1,1,5832.0
+prunus,virginiana,3,3,5528.0
+fraxinus,angustifolia subsp. syriacus,1,1,5408.0
+salix,matsudana,1,1,5400.0
+prunus,triloba,1,1,5000.0
+magnolia,tripetala,3,2,4889.0
+ulmus,chenmoui,4,3,4711.1113357543945
+sorbus,ulleungensis,11,6,4450.0
+quercus,myrsinifolia,7,6,4162.5
+malus,transitoria,3,1,4050.0
+fagus,,1,1,4050.0
+malus,baccata var. mandshurica,1,1,4050.0
+fagus,engleriana,1,1,4050.0
+acer,sieboldianum,1,1,3733.333206176758
+carpinus,cordata,2,2,3688.0
+aesculus,chinensis,1,1,3528.0
+sorbus,,4,4,3200.0
+acer,oliverianum,2,2,3091.6665613651276
+pinus,heldreichii,1,1,3025.0
+tilia,kiusiana,1,1,2879.9999237060547
+aesculus,x mutabilis,4,3,2850.0
+acer,oblongum,3,3,2799.9999046325684
+magnolia,delavayi,3,3,2749.0
+crataegus,n. sp.,1,1,2700.0
+malus,x robusta,11,5,2600.0
+betula,davurica,4,1,2592.0
+magnolia,sieboldii,1,1,2500.0
+populus,pamirica,1,1,2500.0
+quercus,phillyreoides,30,4,2466.0
+sophora,,2,2,2218.0
+sorbus,discolor,2,2,2050.0
+quercus,trojana,1,1,2025.0
+quercus,canbyi,1,1,2025.0
+quercus,mongolica,2,2,1948.5
+aesculus,californica,3,2,1872.0
+castanea,dentata,2,1,1800.0
+sophora,microphylla,1,1,1800.0
+sorbus,vestita,2,1,1800.0
+pinus,cembra,3,1,1600.0
+acer,maximowiczianum,2,1,1458.333283662796
+prunus,americana,2,2,1450.0
+quercus,alba,5,1,1406.25
+fraxinus,sieboldiana,2,2,1250.0
+paulownia,fortunei,3,3,1200.0
+tilia,miqueliana,3,1,1124.9999701976776
+corylus,,3,3,1042.0
+liquidambar,formosana,3,3,1025.0
+magnolia,x brooklynensis,4,3,949.0
+acer,coriaceifolium,1,1,933.3333015441895
+ulmus,davidiana,2,2,871.1111526489258
+pinus,coulteri,3,2,821.0
+ginkgo,,2,2,800.0
+malus,n. sp.,1,1,800.0
+prunus,persica var.nucipersica,2,2,650.0
+carpinus,carpinifolia,1,1,648.0
+sorbus,cashmiriana,1,1,648.0
+populus,ciliata,3,2,569.0
+acer,macrophyllum,1,1,524.9999821186066
+castanea,mollissima,1,1,450.0
+carpinus,coreana,1,1,338.0
+sorbus,vilmorinii,1,1,338.0
+quercus,crassifolia,1,1,324.0
+taxus,cuspidata,1,1,324.0
+fraxinus,chinensis,1,1,288.0
+magnolia,virginiana,1,1,225.0
+quercus,ithaburensis var. macrolepis,2,1,225.0
+quercus,rotundifolia,1,1,225.0
+salix,acutifolia,5,3,225.0
+aesculus,chinensis var. wilsonii,3,1,200.0
+sorbus,padus,1,1,200.0
+alnus,formosana,1,1,200.0
+sorbus,scalaris,2,1,200.0
+fraxinus,xanthoxyloides,1,1,200.0
+fraxinus,mandshurica,2,1,200.0
+fraxinus,ianuginosa,2,2,170.0
+salix,pyrifolia,1,1,150.0
+salix,exigua,1,1,150.0
+parrotia,subaequalis,2,1,108.0
+magnolia,macrophylla,2,1,100.0
+pinus,parviflora,1,1,100.0
+betula,chinensis,1,1,98.0
+sorbus,forrestii,1,1,72.0
+pinus,rigida,2,1,64.0
+quercus,alnifolia,1,1,56.25
+salix,magnifica,1,1,54.0
+betula,tianschanica,1,1,50.0
+alnus,rubra,2,1,50.0
+betula,occidentalis,1,1,50.0
+salix,daphnoides,3,1,37.5
+corylus,fargesii,1,1,32.0
+sorbus,randaiensis,1,1,32.0
+aesculus,sylvatica,2,1,32.0
+sorbus,meliosmifolia,1,1,18.0
+fagus,sylvatica f. tortuosa (faux de verzy group),1,1,8.0
+quercus,lanata,1,1,2.25
+buxus,,1,0,
+pinus,mugo var. pumilio,1,0,
+broussonetia,kazinoki,1,0,
+cupressus,bakeri,1,0,
+washingtonia,filifera,2,0,
+wisteria,,1,0,
+pseudotsuga,menziesii var. glauca,1,0,
+x crataemespilus,grandiflora,2,0,
+sambucus,sp.,7,0,
+corylus,chinensis,3,0,
+cupressus,sp.,42,0,
+ligustrum,vulgaris,1,0,
+tilia,x flaccida,2,0,
+juniperus,thurifera,1,0,
+pseudocydonia,sinensis,2,0,
+juniperus,chinensis var. sargentii,1,0,
+sassafras,albidum,16,0,
+elaeagnus,commutata,1,0,
+nothofagus,sp.,1,0,
+non spécifié,n. sp.,2,0,
+araucaria,sp.,2,0,
+tamarix,tetrandra,3,0,
+picea,glauca,3,0,
+larix,x marschlinsii,2,0,
+ostrya,,2,0,
+platycarya,strobilacea,2,0,
+ehretia,acuminata var. obovata,2,0,
+bischofia,polycarpa,1,0,
+abelia,,1,0,
+amelanchier,arborea,95,0,
+tamarix,,2,0,
+juniperus,,1,0,
+cryptomeria,,1,0,
+gymnocladus,chinensis,3,0,
+styphnolobium,n. sp.,5,0,
+pinus,banksiana,3,0,
+metasequoia,,1,0,
+tamarix,sp.,24,0,
+picea,,1,0,
+ptelea,trifoliata,16,0,
+chionanthus,virginicus,1,0,
+crataegus,aprica,2,0,
+sequoia,sempervirens,51,0,
+cornus,quinquenervis,1,0,
+cercidiphyllum,sp.,2,0,
+osmanthus,x burkwoodii,3,0,
+crataegus,ambigua,1,0,
+abies,cephalonica,3,0,
+sambucus,,7,0,
+styphnolobium,,405,0,
+euonymus,europaeus,15,0,
+fremontodendron,californicum,6,0,
+nyssa,sylvatica,17,0,
+celtis,sp.,28,0,
+zanthoxylum,n. sp.,1,0,
+idesia,polycarpa,3,0,
+syringa,pekinensis,1,0,
+morus,rubra,1,0,
+euonymus,sp.,3,0,
+ailanthus,altissima,646,0,
+gymnocladus,,6,0,
+phillyrea,sp.,4,0,
+firmiana,simplex,14,0,
+amelanchier,x lamarckii,397,0,
+buxus,balearica,4,0,
+ulmus,procera,1,0,
+eriobotrya,japonicum,1,0,
+hesperocyparis,arizonica,1,0,
+syringa,x chinensis,1,0,
+picea,pungens,38,0,
+x sorbopyrus,auricularis,1,0,
+torreya,sp.,2,0,
+platycladus,,1,0,
+ligustrum,sp.,15,0,
+aralia,elata,5,0,
+alangium,platanifolium,12,0,
+cinnamomum,camphora,15,0,
+ehretia,macrophylla,2,0,
+picea,asperata var. retroflexa,1,0,
+cladrastis,sinensis,11,0,
+carica,papaya,1,0,
+pinus,sabiniana,2,0,
+laurus,nobilis,42,0,
+torreya,grandis,3,0,
+ligustrum,ovalifolium,24,0,
+lagerstroemia,indica,946,0,
+juglans,cinerea,2,0,
+wollemia,nobilis,5,0,
+picea,orientalis,12,0,
+celtis,julianae,7,0,
+clerodendrum,sp.,3,0,
+acer,discolor,1,0,
+pistacia,,6,0,
+amelanchier,,19,0,
+picea,asperata,3,0,
+malus,sieversii,3,0,
+juniperus,sp.,4,0,
+quercus,augustinii,2,0,
+betula,luminifera,1,0,
+toona,sp.,2,0,
+betula,delavayi subsp. potaninii,1,0,
+celtis,occidentalis var cordata,1,0,
+ligustrum,delavayanum,1,0,
+celtis,occidentalis var. reticulata,1,0,
+washingtonia,robusta,1,0,
+pterocarya,stenoptera,12,0,
+eriobotrya,,2,0,
+sambucus,nigra,145,0,
+juglans,mandshurica,1,0,
+clerodendrum,trichotomum var. fargesii,6,0,
+paliurus,spina-christi,4,0,
+abies,recurvata,1,0,
+picea,sitchensis,3,0,
+picea,wilsonii,1,0,
+styrax,officinalis,1,0,
+juniperus,chinensis,2,0,
+crataegus,viridis,2,0,
+nothofagus,antarctica var. uliginosa,2,0,
+sorbus,hybrida,2,0,
+cephalotaxus,harringtonia,20,0,
+cupressus,,8,0,
+crataegus,rotundifolia var. aboriginum,1,0,
+robinia,pseudoacacia,2161,0,
+rhamnus,cathartica,3,0,
+taxus,brevifolia,1,0,
+broussonetia,papyrifera,143,0,
+broussonetia,,1,0,
+elaeagnus,sp.,2,0,
+laburnum,x watereri,4,0,
+fontanesia,phillyreoides subsp. fortunei,11,0,
+pinus,tabuliformis,1,0,
+buxus,sp.,4,0,
+crataegus,pinnatifida,1,0,
+aesculus,glabra,1,0,
+corylus,x colurnoides,1,0,
+chamaecyparis,lawsoniana,112,0,
+morus,cathayana,1,0,
+phillyrea,latifolia,31,0,
+picea,abies,114,0,
+platycladus,orientalis,45,0,
+salix,purpurea,2,0,
+hibiscus,syriacus,19,0,
+juglans,nigra,669,0,
+viburnum,tinus,4,0,
+cryptomeria,japonica,15,0,
+abies,homolepis,2,0,
+rhus,typhina,42,0,
+trachycarpus,fortunei,284,0,
+podocarpus,matudae,1,0,
+prunus,domestica subsp. insititia,1,0,
+nyssa,sinensis,3,0,
+cercis,sp.,11,0,
+zanthoxylum,alatum,2,0,
+diospyros,rhombifolia,1,0,
+ostrya,virginiana,2,0,
+kalopanax,septemlobus,2,0,
+alangium,,1,0,
+trachycarpus,,1,0,
+magnolia,officinalis,1,0,
+zanthoxylum,bungei,1,0,
+cercidiphyllum,,2,0,
+diospyros,duclouxii,2,0,
+cercis,chinensis,9,0,
+salix,humilis var. microphylla,2,0,
+buxus,sempervirens,131,0,
+quercus,muehlenbergii,1,0,
+chamaecyparis,,2,0,
+cornus,kousa var. chinensis,1,0,
+ehretia,sp.,4,0,
+prunus,curdica,2,0,
+ligustrum,compactum var. compactum,1,0,
+sequoiadendron,,2,0,
+poliothyrsis,sinensis,5,0,
+cephalotaxus,,2,0,
+buddleja,davidii,3,0,
+ficus,benjamina,2,0,
+robinia,pseudocamellia,1,0,
+celtis,sinensis,27,0,
+carya,cordiformis,3,0,
+abies,numidica,5,0,
+juglans,regia,81,0,
+mespilus,germanica,59,0,
+ligustrum,vulgare,2,0,
+vitex,,1,0,
+picea,sp.,12,0,
+robinia,,9,0,
+ficus,carica,143,0,
+acacia,sp.,5,0,
+zanthoxylum,americanum,1,0,
+eriobotrya,japonica,60,0,
+picea,smithiana,2,0,
+ehretia,,1,0,
+umbellularia,californica,1,0,
+cunninghamia,lanceolata var. konishii,1,0,
+fontanesia,fortunei,2,0,
+syringa,vulgaris,3,0,
+cephalotaxus,fortunei,14,0,
+nothofagus,obliqua var. macrocarpa,1,0,
+elaeagnus,umbellata,2,0,
+thujopsis,dolabrata,4,0,
+zanthoxylum,piperitum,7,0,
+ligustrum,lucidum,255,0,
+abies,,2,0,
+plagianthus,betulinus,1,0,
+genista,,1,0,
+euscaphis,japonica,1,0,
+maackia,amurensis,4,0,
+cotoneaster,sp.,8,0,
+phoenix,canariensis,3,0,
+morus,nigra,54,0,
+crataegus,x lettermanii,1,0,
+robinia,sp.,6,0,
+morus,,13,0,
+juniperus,sabina,2,0,
+cupressus,arizonica,67,0,
+eucalyptus,pauciflora subsp. niphophila,1,0,
+sapindus,mukorossi,1,0,
+non spécifié,,119,0,
+olea,europaea,232,0,
+fraxinus,bungeana,2,0,
+acer,sempervirens,2,0,
+araucaria,angustifolia,2,0,
+fontanesia,phillyreoides,47,0,
+exochorda,x macrantha,1,0,
+rhus,verniciflua,1,0,
+maclura,pomifera,67,0,
+tetradium,daniellii (hupehense group),1,0,
+picea,omorika,8,0,
+picea,schrenkiana,1,0,
+abies,sp.,16,0,
+cydonia,,8,0,
+cupressus,macrocarpa,1,0,
+cornus,florida,10,0,
+abies,concolor,15,0,
+luma,chequen,2,0,
+caragana,pekinensis,1,0,
+tilia,chinensis,3,0,
+juniperus,x media,1,0,
+fraxinus,chinensis subsp. rhynchophylla,2,0,
+arbutus,unedo,105,0,
+abies,cilicica,2,0,
+abies,alba,5,0,
+viburnum,,7,0,
+alnus,serrulata,1,0,
+styphnolobium,japonica,1,0,
+acer,opalus subsp. obtusatum,1,0,
+diospyros,sp.,3,0,
+chamaecyparis,sp.,97,0,
+ehretia,dicksonii,47,0,
+cotinus,obovatus,1,0,
+non spécifié,sp.,426,0,
+diospyros,kaki,38,0,
+tamarix,parviflora,1,0,
+taxodium,distichum var. imbricatum,2,0,
+chaenomeles,sp.,1,0,
+photinia,glabra,1,0,
+acacia,dealbata,45,0,
+celtis,,43,0,
+pinus,monophylla,1,0,
+ligustrum,sinense,11,0,
+vitex,agnus-castus,1,0,
+albizia,sp.,6,0,
+celtis,occidentalis,143,0,
+robinia,ornus,1,0,
+x cupressocyparis,sp.,2,0,
+picea,pungens f. glauca,10,0,
+photinia,x fraseri,76,0,
+betula,forrestii,1,0,
+crataegus,spathulata,1,0,
+ulmus,americana,1,0,
+eucalyptus,gunnii,59,0,
+lindera,glauca,1,0,
+pterocarya,fraxinifolia,492,0,
+toona,sinensis,755,0,
+larix,sp.,1,0,
+davidia,involucrata var. vilmoriniana,11,0,
+cercis,canadensis,27,0,
+chamaecyparis,pisifera,24,0,
+eriolobus,trilobata,1,0,
+chimonanthus,praecox,3,0,
+philadelphus,coronarius,1,0,
+aesculus,turbinata,3,0,
+lagerstroemia,sp.,11,0,
+acer,diabolicum,1,0,
+lagerstroemia,,7,0,
+liquidambar,acalycina,3,0,
+cornus,sanguinea,11,0,
+pyrus,communis subsp. pyraster ((l.) ehrh. ),1,0,
+pterocarya,rhoifolia,1,0,
+ligustrum,japonicum,216,0,
+pinus,contorta var. latifolia,2,0,
+carya,sp.,4,0,
+amelanchier,sp.,75,0,
+phoenix,,1,0,
+nyssa,aquatica,1,0,
+pittosporum,heterophyllum,2,0,
+phillyrea,angustifolia,22,0,
+eucommia,ulmoides,17,0,
+x chitalpa,tashkentensis,79,0,
+picea,likiangensis var. montigena,1,0,
+crataegus,canbyi,1,0,
+cupressus,chengiana,1,0,
+gymnocladus,dioica,327,0,
+robinia,hispida,3,0,
+trachycarpus,wagnerianus,4,0,
+ilex,latifolia,1,0,
+celtis,laevigata,2,0,
+larix,decidua,31,0,
+ailanthus,,3,0,
+cornus,kousa,7,0,
+abies,grandis,2,0,
+pterostyrax,hispida,6,0,
+davidia,involucrata,21,0,
+ceratonia,siliqua,2,0,
+crataegus,crus-galli,1,0,
+x sycoparrotia,semidecidua,11,0,
+pterocarya,,2,0,
+staphylea,colchica,6,0,
+lonicera,maackii,8,0,
+brahea,armata,3,0,
+x chitalpa,sp.,3,0,
+ilex,sp.,13,0,
+toona,,4,0,
+pistacia,sp.,4,0,
+picea,breweriana,5,0,
+lithocarpus,edulis,1,0,
+styrax,japonicus,1,0,
+cupressus,funebris,1,0,
+styrax,hemsleyanus,1,0,
+osmanthus,sp.,1,0,
+abies,nordmanniana,23,0,
+plagianthus,regius,1,0,
+zanthoxylum,caribaeum,1,0,
+ilex,,8,0,
+fraxinus,latifolia,1,0,
+exochorda,racemosa subsp. giraldii,2,0,
+rhamnus,alaternus,6,0,
+cornus,hongkongensis,1,0,
+abies,pardei,1,0,
+chamaecyparis,humilis,1,0,
+pinus,sylvestris var. sylvestris,2,0,
+photinia,sp.,1,0,
+juglans,microcarpa,1,0,
+parrotiopsis,jacquemontiana,1,0,
+robinia,x ambigua,7,0,
+celtis,labilis,3,0,
+trachycarpus,sp.,3,0,
+taiwania,cryptomerioides,3,0,
+halesia,carolina,15,0,
+hesperocyparis,macrocarpa,3,0,
+aralia,spinosa,1,0,
+magnolia,acuminata,2,0,
+daphniphyllum,himalense var. macropodum,1,0,
+celtis,koraiensis,3,0,
+calocedrus,decurrens,61,0,
+ilex,aquifolium,387,0,
+betula,alleghaniensis,2,0,
+garrya,elliptica,1,0,
+abies,koreana,4,0,
+jubaea,chilensis,1,0,
+cephalotaxus,sp.,1,0,
+juglans,sp.,31,0,
+butia,capitata,3,0,
+rhamnus,sp.,1,0,
+ziziphus,,1,0,
+corylus,americana,2,0,
+tilia,mandshurica,1,0,
+acer,x conspicuum,1,0,
+alangium,chinense,8,0,
+ligustrum,,5,0,
+abies,pinsapo,29,0,
+picea,obovata,1,0,
+ficus,palmata,1,0,
+koelreuteria,bipinnata,2,0,
+phellodendron,amurense,29,0,
+picea,koyamai,1,0,
+albizia,julibrissin,443,0,
+diospyros,lotus,86,0,
+celtis,jessoensis,5,0,
+x cupressocyparis,leylandii,112,0,
+cupressus,sempervirens,334,0,
+robinia,viscosa,6,0,
+quercus,x heterophylla,4,0,
+argyrocytisus,battandieri,1,0,
+cercidiphyllum,japonicum,197,0,
+robinia,x margaretta,29,0,
+mespilus,,1,0,
+fagus,taurica,1,0,
+podocarpus,macrophyllus,2,0,
+schinus,molle,1,0,
+picea,mariana,1,0,
+abies,lasiocarpa,1,0,
+caragana,arborescens,3,0,
+carya,ovata,5,0,
+abies,nebrodensis,2,0,
+cornus,macrophylla,1,0,
+bischofia,javanica,2,0,
+ficus,sp.,7,0,
+hemiptelea,davidii,2,0,
+zanthoxylum,simulans,10,0,
+melia,azedarach,128,0,
+sabal,minor,1,0,
+nyssa,sylvatica var. biflora,1,0,
+larix,kaempferi,4,0,
+crataegus,venustula,1,0,
+poncirus,trifoliata,10,0,
+crataegus,baccata,1,0,
+tsuga,heterophylla,6,0,
+metasequoia,glyptostroboides,121,0,
+liquidambar,orientalis,3,0,
+pinus,ponderosa,1,0,
+albizia,,7,0,
+chamaerops,humilis,3,0,
+crataegus,calpodendron,1,0,
+betula,x caerulea,2,0,
+acer,heldreichii subsp. trautvetteri,1,0,
+hovenia,dulcis,5,0,
+asimina,triloba,3,0,
+carya,illinoinensis,13,0,
+tetradium,sp.,2,0,
+fraxinus,velutina,1,0,
+juniperus,oxycedrus,1,0,
+viburnum,odoratissimum,3,0,
+phellodendron,chinense,5,0,
+pittosporum,sp.,3,0,
+castanopsis,fargesii,1,0,
+sophora,flavescens,1,0,
+juglans,x bixbyi,1,0,
+hippophae,rhamnoides,30,0,
+picea,engelmannii,3,0,
+pterostyrax,corymbosa,1,0,
+cornus,sp.,35,0,
+chamaecyparis,nootkatensis,23,0,
+phillyrea,,2,0,
+pistacia,terebinthus,4,0,
+cunninghamia,lanceolata,8,0,
+cydonia,oblonga,108,0,
+hamamelis,virginiana,1,0,
+punica,,1,0,
+taxodium,sp.,1,0,
+eriolobus,,11,0,
+tetradium,daniellii,92,0,
+ostrya,carpinifolia,1207,0,
+juniperus,virginiana,7,0,
+acca,sellowiana,1,0,
+rhus,sp.,1,0,
+frangula,alnus,2,0,
+pinus,ponderosa subsp. scopulorum,1,0,
+eucalyptus,sp.,23,0,
+crataegus,coccinioides,2,0,
+poncirus,,1,0,
+crataegus,x sorbifolia,2,0,
+cladrastis,kentukea,60,0,
+juniperus,x pfitzeriana,5,0,
+pterocarya,sp.,21,0,
+amelanchier,alnifolia,16,0,
+laurus,sp.,3,0,
+hovenia,tomentella,1,0,
+juglans,major,2,0,
+cercis,siliquastrum,1307,0,
+sequoiadendron,sempervirens,1,0,
+olea,europea,27,0,
+morus,alba,568,0,
+cotoneaster,franchetii,1,0,
+heptacodium,miconioides,18,0,
+clerodendrum,trichotomum,41,0,
+salix,hookeriana,1,0,
+abelia,triflora,1,0,
+cornus,,19,0,
+pyrus,ussuriensis,1,0,
+cornus,mas,441,0,
+pterocarya,x rehderiana,2,0,
+sequoiadendron,giganteum,68,0,
+amelanchier,ovalis,28,0,
+juglans,ailantifolia,1,0,
+fontanesia,,1,0,
+celtis,biondii,1,0,
+nothofagus,antarctica,19,0,
+populus,koreana,1,0,
+araucaria,araucana,27,0,
+melia,,2,0,
+gymnocladus,sp.,7,0,
+celtis,australis,4302,0,
+juniperus,communis,14,0,
+picea,glehnii,2,0,
+magnolia,acuminata subsp. subcordata,1,0,
+syringa,sp.,2,0,
+catalpa,x erubescens,3,0,
+brucea,javanica,1,0,
+tsuga,canadensis,2,0,
+clerodendrum,,2,0,
+diospyros,virginiana,12,0,
+quercus,falcata,1,0,
+chionanthus,retusus,9,0,
+alangium,sp.,2,0,
+amelanchier,canadensis,35,0,
+chamaecyparis,obtusa,5,0,
+keteleeria,fortunei,1,0,
+crataegus,champlainensis,1,0,
+photinia,,3,0,
+gleditsia,japonica,1,0,
+malus,prunifolia,1,0,
+laburnum,sp.,4,0,
+cornus,officinalis,20,0,
+fraxinus,angustifolia subsp. oxycarpa,2,0,
+aria,,4,0,
+nothofagus,obliqua,3,0,
+amelanchier,laevis,13,0,
+taxodium,distichum,27,0,
+pistacia,chinensis,2,0,
+styphnolobium,japonicum var. pubescens,21,0,
+torreya,californica,4,0,
+cordyline,australis,2,0,
+olea,,9,0,
+laurus,,1,0,
+inconnu,,1,0,
+elaeagnus,angustifolia,132,0,
+cladrastis,sp.,4,0,
+pteroceltis,tatarinowii,1,0,
+crataegus,chrysocarpa var. phoenicea,1,0,
+toxicodendron,vernicifluum,2,0,
+phellodendron,japonicum,1,0,
+ficus,n. sp.,1,0,
+carya,aquatica,1,0,
+punica,granatum,14,0,
+cotinus,coggygria,14,0,
+eucalyptus,,3,0,
+abies,bracteata,26,0,
+chaenomeles,cathayensis,2,0,
+magnolia,hypoleuca,1,0,
+ailanthus,vilmoriniana,1,0,
+x chitalpa,,5,0,
+pseudotsuga,menziesii,9,0,
+eucalyptus,parvula,2,0,
+celtis,bungeana,1,0,
+magnolia,sprengeri,3,0,
+morus,sp.,82,0,
+magnolia,x proctoriana,2,0,
+callistemon,viminalis,2,0,
+phoenix,sp.,1,0,
+cornus,controversa,23,0,
+rhododendron,arboreum,5,0,
+ficus,,1,0,
+maclura,tricuspidata,1,0,
+populus,laurifolia,1,0,
+staphylea,pinnata,1,0,
+laburnum,anagyroides,49,0,
+wisteria,sinensis,1,0,
+styphnolobium,sp.,46,0,
+celtis,tenuifolia,2,0,
+pinus,densiflora,2,0,
+sycopsis,sinensis,5,0,
+acer,hyrcanum,1,0,
+stachyurus,chinensis,1,0,
+aria,edulis,234,0,
+zanthoxylum,,1,0,
