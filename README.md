@@ -18,6 +18,7 @@ arbres-paris/
 │   ├── correspondance.py   relie les espèces de Paris à Arboclimat
 │   ├── import_bdd.py       crée les tables et remplit la base
 │   ├── analyse.py          calcule les indicateurs et produit les exports pour QGIS
+│   ├── verifier_exports.py contrôle automatique des CSV de data/exports/
 │   ├── utils.py            connexion à la base (SQLAlchemy), utilisée par analyse.py
 │   └── test_connexion.py   teste la connexion à PostgreSQL
 ├── sql/
@@ -82,11 +83,15 @@ Tous les scripts (`import_bdd.py`, `utils.py`…) lisent ces mêmes noms de vari
 À lancer depuis la racine du projet, **dans cet ordre** (sous Linux, remplacer `py` par `python3`) :
 
 ```
+py scripts/test_connexion.py
 py scripts/nettoyage.py
 py scripts/correspondance.py
 py scripts/import_bdd.py
 py scripts/analyse.py
+py scripts/verifier_exports.py
 ```
+
+`test_connexion.py` vérifie d'abord que le `.env` est correct (il affiche la version de PostgreSQL). `verifier_exports.py` contrôle à la fin les fichiers produits : il doit afficher « Tout est bon. »
 
 | Script | Lit | Produit |
 |---|---|---|
@@ -94,8 +99,9 @@ py scripts/analyse.py
 | `correspondance.py` | `data/clean/` | `data/clean/correspondance.csv` |
 | `import_bdd.py` | `data/clean/` + surfaces | la base `arbres_paris` remplie |
 | `analyse.py` | la base + `sql/requetes.sql` | la vue `v_arbre_analyse` et les CSV de `data/exports/` |
+| `verifier_exports.py` | `data/exports/` | un bilan des contrôles (OK / ERREUR) |
 
-`import_bdd.py` supprime et recrée les tables à chaque lancement : il peut être relancé sans risque de doublons.
+`import_bdd.py` supprime et recrée les tables (et la vue d'analyse, qui en dépend) à chaque lancement : il peut être relancé sans risque de doublons. Il faut ensuite relancer `analyse.py`, qui recrée la vue.
 
 Résultat attendu dans la base :
 
@@ -110,7 +116,7 @@ Résultat attendu dans la base :
 
 ## Résultats : les exports pour QGIS
 
-`analyse.py` crée dans la base la vue **`v_arbre_analyse`** (une ligne par arbre, avec son indice CO₂ et sa classe de robustesse), affiche des contrôles qualité, puis écrit dans `data/exports/` :
+`analyse.py` crée dans la base la vue **`v_arbre_analyse`** (une ligne par arbre, avec son indice CO₂ et sa classe de robustesse), puis écrit dans `data/exports/` :
 
 | Fichier | Une ligne par | Jointure QGIS |
 |---|---|---|
@@ -122,6 +128,7 @@ Résultat attendu dans la base :
 Colonnes des fichiers de stats : `id_zone`, `nom_zone`, `nb_arbres`, `nb_reconnus`, `pct_reconnus`, `nb_arbres_co2`, `co2_total`, `co2_moyen`, `surface_ha`, `co2_ha`, `pct_adaptees`, `pct_incertaines`, `pct_non_renseignees`, `classe_co2`, `classe_robustesse`.
 
 - `classe_co2` est calculée sur `co2_ha` (quartiers, arrondissements) ou sur `co2_moyen` (types d'espace, qui n'ont pas de surface)
+- `pct_adaptees`, `pct_incertaines` et `pct_non_renseignees` sont calculés sur l'ensemble des arbres de la zone
 - `classe_robustesse` est calculée sur `pct_adaptees`
 - les classes vont de 1 (faible) à 5 (fort), découpées par **quantiles** (option Jenks possible dans `analyse.py`, avec `pip install mapclassify`)
 - séparateur virgule, point décimal, UTF-8
@@ -146,8 +153,8 @@ arrondissement 1 ── * quartier 1 ── * arbre * ── 1 espece * ── 0
 - **Périmètre** : arbres situés dans Paris, bois de Boulogne et de Vincennes compris. Les arbres gérés par la Ville hors de Paris (92, 93, 94) sont exclus.
 - **Correspondance des espèces** avec Arboclimat, dans cet ordre : synonyme botanique (ex. *Platanus × hispanica* = *Platanus × acerifolia*), nom exact, puis moyenne du genre. 87,9 % des arbres ont une note.
 - **Indice CO₂** = note de stockage × circonférence². C'est un indice relatif, pas des tonnes.
-- **Robustesse** : adaptée (résilience ≥ 3,5), incertaine (= 2,5), non renseignée (vide).
-- **Données manquantes** : 1 arbre sans genre (classé "inconnu") et 1 arbre sans type d'espace (classé "Non renseigné").
+- **Robustesse** : adaptée (résilience ≥ 3,5), incertaine (= 2,5), non renseignée (pas de note ou espèce sans correspondance).
+- **Données manquantes** : 1 arbre sans genre (classé "inconnu") et 1 arbre sans type d'espace (classé "Non renseigné"). Les 6 597 arbres à circonférence nulle sont gardés, mais exclus de l'indice CO₂.
 
 ## Équipe
 
