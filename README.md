@@ -1,18 +1,45 @@
 # Arbres de Paris : CO₂ et robustesse climatique
 
-Mini-projet informatique M1 Géomatique (GéoData Paris).
+Mini-projet informatique de M1 Géomatique (GéoData Paris, décembre 2026), réalisé en groupe de 3.
 
-On croise l'inventaire des arbres de Paris avec le référentiel **Arboclimat** (ADEME) pour estimer le stockage de carbone et la robustesse climatique des arbres, par quartier, par arrondissement et par type d'espace. Les données sont nettoyées en Python, stockées dans une base **PostgreSQL**, analysées en SQL et cartographiées sous **QGIS**.
+**Question :** où, dans Paris, les arbres stockent-ils le plus de carbone, et où sont-ils le mieux adaptés au climat futur ?
+
+On croise l'inventaire des arbres de la Ville de Paris (195 301 arbres) avec le référentiel **Arboclimat** de l'ADEME (68 essences notées), par quartier, par arrondissement et par type d'espace. Les données sont nettoyées en **Python (pandas)**, stockées dans une base **PostgreSQL**, analysées en SQL et cartographiées sous **QGIS**.
+
+![Indice de stockage carbone par hectare, par quartier](resultats/Carte_CO2.png)
+
+## Résultats clés
+
+- **87,9 % des arbres** ont pu être reliés à une note Arboclimat (correspondance exacte, synonymes botaniques ou moyenne du genre).
+- **Le platane commun représente 57 % de l'indice CO₂ de Paris**, alors qu'il ne compte que pour 19 % des arbres.
+- **Seulement 24 % des arbres** sont d'une essence adaptée au climat futur, de 1 % à 37 % selon les quartiers.
+- Les quartiers qui stockent le plus de carbone ne sont pas les mieux adaptés : les **Champs-Élysées** sont 3e pour le stockage, mais n'ont que 3 % d'essences adaptées.
+- Les **alignements** (arbres de rue) stockent le plus, mais ne sont adaptés qu'à 16,5 %.
+
+| Essences adaptées au climat | Arbres reconnus dans Arboclimat |
+|---|---|
+| ![Part d'essences adaptées, par quartier](resultats/Carte_Robustesse.png) | ![Part d'arbres reconnus, par quartier](resultats/Carte_Reconnaissance.png) |
+
+Le rapport complet (méthode, résultats, recommandations) est dans [`resultats/`](resultats/).
+
+## Chaîne de traitement
+
+```
+CSV bruts ──> nettoyage.py ──> correspondance.py ──> import_bdd.py ──> PostgreSQL ──> analyse.py ──> CSV ──> cartes QGIS
+             (pandas)         (3 niveaux de         (6 tables,                       (vue SQL,
+                               correspondance)        clés étrangères)                  indicateurs)
+```
 
 ## Structure du projet
 
 ```
 arbres-paris/
 ├── data/
-│   ├── raw/            données brutes (sur le Drive, pas sur Git)
+│   ├── raw/            données brutes (non versionnées, voir « Récupérer les données »)
 │   ├── clean/          données nettoyées, recréées par les scripts (pas sur Git)
 │   └── exports/        CSV de résultats pour QGIS (produits par analyse.py)
 ├── docs/               sujet, diagramme de la base (modele_bdd.drawio / .png)
+├── resultats/          cartes (PNG) et rapport (PDF)
 ├── scripts/
 │   ├── nettoyage.py        nettoie les données brutes → data/clean/
 │   ├── correspondance.py   relie les espèces de Paris à Arboclimat
@@ -58,11 +85,10 @@ pip install -r requirements.txt
 
 **4. Récupérer les données**
 
-Télécharger le contenu du dossier Drive `arbres-paris-data` (lien à demander au groupe) et le placer dans `data/raw/` :
-- `les-arbres.csv` : inventaire des arbres de Paris
-- `BDD choix des essences.csv` : référentiel Arboclimat
-- `arbre_zone.csv` : quartier et arrondissement de chaque arbre (jointure spatiale QGIS)
-- `quartiers_surface.csv`, `arrondissements_surface.csv` : surfaces en hectares (Lambert 93)
+Les données brutes ne sont pas dans le dépôt (trop lourdes). Placer dans `data/raw/` :
+- `les-arbres.csv` : inventaire des arbres, en open data sur opendata.paris.fr (jeu « Les arbres ») ;
+- `BDD choix des essences.csv` : référentiel Arboclimat de l'ADEME ;
+- `arbre_zone.csv`, `quartiers_surface.csv`, `arrondissements_surface.csv` : fichiers produits par la partie SIG (jointure spatiale et surfaces sous QGIS), disponibles sur demande.
 
 **5. Créer le fichier `.env`**
 
@@ -158,6 +184,6 @@ arrondissement 1 ── * quartier 1 ── * arbre * ── 1 espece * ── 0
 
 ## Équipe
 
-- BDD : nettoyage, correspondance des espèces, base PostgreSQL
-- Analyses : calcul des indicateurs, exports pour QGIS
-- SIG : jointure spatiale, surfaces, cartes
+- **F. Azami Idrissi** : base de données (nettoyage, correspondance des espèces, modèle UML, PostgreSQL, import Python)
+- **S. Bonami** : analyses (indicateurs, exports pour QGIS)
+- **M.L. Wade** : SIG (jointure spatiale, surfaces, cartes)
